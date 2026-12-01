@@ -14,13 +14,13 @@
     </header>
 
     <nav>
-        <a href="#" class="activo">Inicio</a>
+        <a href="MiCV.html">Inicio</a>
         <a href="aficiones.html">Aficiones</a>
-        <a href="contacto.html">Contacto</a>
     </nav>
 
     <main>
         <form action="#" method="post">
+            <section>
             <fieldset>
                 <legend>Datos de contacto</legend>
                 <label>Nombre y apellidos *</label>
@@ -35,8 +35,9 @@
                 <input name="Adjuntar CV en PDF" type="file">
 
             </fieldset>
-
+            </section>
             <fieldset>
+            <section></section>    
                 <legend>Motivo del Contacto</legend>
                 <label>Motivo del Contaco</label>
                 <select id="motivo" name="motivo" required>
@@ -48,8 +49,10 @@
                     <option value="Otros">Otros motivos</option>
                 </select>
             </fieldset>
+            </section>
 
             <fieldset>
+            <section></section>    
                 <label for="area">Área profesional de interés</label>
                 <input type="text" id="area" name="area" list="areas-profesioanles"
                     placeholder="Escribe o seleciona un área profesional" required>
@@ -61,8 +64,10 @@
                     <option value="Soporte técnico"></option>
                 </datalist>
             </fieldset>
+            </section>
 
             <fieldset>
+                <section>
                 <legend>Datos de contacto</legend>
 
                 <label for="nombre">Nombre:</label>
@@ -94,8 +99,10 @@
                     <option value="Soporte técnico">
                 </datalist>
             </fieldset>
+            </section>
 
             <fieldset>
+            <section>    
                 <legend>Medio de contacto preferido</legend>
 
                 <input type="radio" id="correo" name="medio-contacto" value="correo" requiered>
@@ -103,8 +110,10 @@
                 <input type="radio" id="telefono" name="medio-contacto" value="telefono">
                 <label for="telefono">Teléfono</label>
             </fieldset>
+            </section>
 
             <fieldset>
+            <section>
                 <legend>Autorización de contacto</legend>
 
                 <input type="checkbox" id="autorizacion" name="autorizacion" required>
@@ -114,8 +123,10 @@
                     para responder a esta solicitud.
                 </label>
             </fieldset>
+            </section>
 
             <fieldset>
+            <section>
                 <legend>Mensaje</legend>
 
                 <label for="mensaje">Escribe tu mensaje:</label>
@@ -123,6 +134,7 @@
                 <textarea id="mensaje" name="mensaje" rows="6" cols="50"
                     placeholder="Escribe aquí tu mensaje..."></textarea>
             </fieldset>
+            </section>
             <input type="submit" value="Enviar formulario">
             <input type="reset" value="Limpiar formulario">
 

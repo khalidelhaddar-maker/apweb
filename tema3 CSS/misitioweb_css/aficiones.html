@@ -3,202 +3,100 @@
 
 <head>
     <title CV Khalid El haddar></title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #243247;
-            background: #f3f6fa;
-        }
-
-        header,
-        nav,
-        main,
-        footer {
-            max-width: 1000px;
-            margin: auto;
-        }
-
-        header {
-            padding: 30px 24px;
-            background: #17365d;
-            color: white;
-        }
-
-        nav {
-            padding: 14px 24px;
-            background: #244d78;
-        }
-
-        nav a {
-            color: white;
-            margin-right: 22px;
-            font-weight: bold;
-        }
-
-        main {
-            padding: 24px;
-        }
-
-        section {
-            background: white;
-            padding: 22px;
-            margin: 18px 0;
-            border-radius: 10px;
-        }
-
-        .galeria {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 18px;
-        }
-
-        figure {
-            margin: 0;
-        }
-
-        figure img {
-            width: 100%;
-            height: 170px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        figcaption {
-            font-size: .9rem;
-            color: #526174;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        th,
-        td {
-            border: 1px solid #ccd5df;
-            padding: 10px;
-            text-align: left;
-        }
-
-        th {
-            background: #e7eef6;
-        }
-
-        footer {
-            padding: 20px 24px;
-            text-align: center;
-            color: #526174;
-        }
-    </style>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 
 <body>
     <header>
         <h1>CV Khalid El Haddar</h1>
-        <img src="GATO.avif" width="100px">
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="#">Aficiones</a>
-            <a href="contacto.html">Contacto</a>
+        <img src="imagenes/GATO.avif" alt="Foto de perfil" class="foto-perfil">
+    </header>
+    <nav>
+        <a href="MiCV.html">Inicio</a>
+        <a href="contacto.html">Contacto</a>
 
 
-        </nav>
-        <main>
-            <section id="Aficiones">
-
-            </section>
+    </nav>
+    <main>
+        <section id="Aficiones">
             <h1>Aficiones</h1>
             <p>
                 En este apartado voy hablar de mis aficiones perosnales.
             </p>
+        </section>
+        <section>
+        <div id="Deporte">
 
-            <div id="Deporte">
+            <h2>1. Deporte</h2>
+            <p>
+                Una de mis afciones principales es el deporte en especial el futbol que lop he practicado durante
+                casi toda mi vida y tambien me gusta verlo
 
-                <h2>Deporte</h2>
-                <table>
-                    <tr>
-                        <td>Actividad</td>
-                        <td>Frecuencia</td>
-                        <td>Interes</td>
-                    </tr>
-                    <tr>
-                        <td>Deporte</td>
-                        <td>semanal</td>
-                        <td>medio</td>
-                    </tr>
-                    <tr>
-                        <td>Videjuegos</td>
-                        <td>diario</td>
-                        <td>bajo</td>
-                    </tr>
-                    <tr>
-                    <tr>Series</tr>
-                    <tr>diario</tr>
-                    <tr>alto</tr>
-                    </tr>
+            </p>
+            <img width="250px" src="imagenes/aficion-deporte.png" />
 
-                </table>
-                <p>
-                    Una de mis afciones principales es el deporte en especial el futbol que lop he practicado durante
-                    casi toda mi vida y tambien me gusta verlo
+        </div>
+        </section>
+        <section>
+        <div id="Videojuegos">
+            <h2>2. Videojuegos</h2>
+            <p>
+                los videos es la segunda aficion que tengo ya que me gusta pasar el tiempo jugando con amigos.
 
-                </p>
-                <img width="250px" src="imagenes/aficion-deporte.png" />
+            </p>
+            <img width="250px" src="imagenes/aficion-videojuegos.webp" />
 
+        </div>
+        </section>
+        <section>
+        <div id="Series">
+            <h2>3. Series</h2>
+            <p>
+                Ver series es una de mis aficiones favoritas cuando tengo tiempo libre.
+
+            </p>
+            <img width="250px" src="imagenes/aficion-series.jpeg" />
+
+            <div>
+                <a href="https://www.netflix.com/es">Ir a netflix</a>
             </div>
+        </div>
+        </section>
 
-            <div id="Videojuegos">
-                <h2>Videojuegos</h2>
-                <p>
-                    los videos es la segunda aficion que tengo ya que me gusta pasar el tiempo jugando con amigos.
+        <section>
+            <h2>Frecuencia de mis aficiones</h2>
+            <table>
+                <t>
+                    <th>Actividad</th>
+                    <th>Frecuencia</th>
+                    <th>Interes</th>
+                </t>
+                <tr>
+                    <td>Deporte</td>
+                    <td>semanal</td>
+                    <td>medio</td>
+                </tr>
+                <tr>
+                    <td>Videjuegos</td>
+                    <td>diario</td>
+                    <td>bajo</td>
+                </tr>
+                <tr>
+                    <td>Series</td>
+                    <td>diario</td>
+                    <td>alto</td>
+                </tr>
 
-                </p>
-                <img width="250px" src="imagenes/aficion-videojuegos.webp" />
+            </table>
+        </section>
 
-            </div>
-
-            <div id="Series">
-                <h2>Series</h2>
-                <p>
-                    Ver series es una de mis aficiones favoritas cuando tengo tiempo libre.
-
-                </p>
-                <img width="250px" src="imagenes/aficion-series.jpeg" />
-
-                <div>
-                    <a href="https://www.netflix.com/es">Ir a netflix</a>
-                </div>
-
-
-
-            </div>
-
-
-
-
-
-
-            <section>
-                <h2></h2>
-
-            </section>
-            <!-- formacion academica-->
-            <section>
-
-            </section>
-            <a href="#Afciones">Ir a aficiones</a>
+        <a href="#Afciones">Ir a aficiones</a>
 
 
-        </main>
-        <footer>
+    </main>
+    <footer>
 
-        </footer>
+    </footer>
 </body>
 
 </html>

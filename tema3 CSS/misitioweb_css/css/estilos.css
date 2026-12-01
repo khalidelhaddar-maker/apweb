@@ -1,3 +1,7 @@
+/* =====================================================
+   3.1. RESET BÁSICO Y MODELO DE CAJAS
+   ===================================================== */
+
 * {
     box-sizing: border-box;
 }
@@ -12,6 +16,8 @@ body {
     color: #333333;
 }
 
+/* Paleta de colores (uso de variables CSS) */
+
 :root {
     --color-principal: #2c3e50;
     --color-acento: #3498db;
@@ -20,9 +26,15 @@ body {
 }
 
 /* Después, para usar un color guardado, escribe var(--nombre): */
-h1 {
+
+h1, h2, h3 {
     color: var(--color-principal);
 }
+
+
+/* =====================================================
+   3.2. CONTENEDOR PRINCIPAL DE LA PÁGINA
+   ===================================================== */
 
 main {
     max-width: 900px;      /* Ancho máximo del contenido */
@@ -37,6 +49,18 @@ section {
     border-radius: 8px;
     border: 1px solid #dddddd;
 }
+
+footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* =====================================================
+   3.3. MENÚ DE NAVEGACIÓN CON FLEXBOX Y ESTADO ACTIVO
+   ===================================================== */
 
 nav {
     background-color: #2c3e50;
@@ -58,7 +82,208 @@ nav a:hover {
     background-color: #34495e;  /* Cambia el fondo al pasar el ratón */
 }
 
+/* Indicación de página activa */
+
 nav a.activo {
     background-color: #3498db;  /* Color distintivo para la página actual */
     color: #ffffff;
+}
+
+
+/* =====================================================
+   3.4. CABECERA, IMÁGENES Y FORMATOS DE TEXTO
+   ===================================================== */
+
+/* Fotografía de perfil */
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+}
+
+header {
+    text-align: center; background-color: #76c0f1;
+}
+
+header h1{
+    margin: 0px;
+    font-size: 30px;
+}
+
+main img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+main ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+main ul li {
+    margin-bottom: 8px;
+}
+
+main ul li::before {
+    content: "▸ ";
+    color: #3498db;
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+main ul ul {
+    padding-left: 25px;
+    margin-top: 6px;
+}
+
+main ul ul li::before {
+    content: "• ";
+    color: #2c3e50;
+}
+
+main ol li {
+    margin-bottom: 8px;
+}
+
+main ol li::marker {
+    color: #3498db;
+    font-weight: bold;
+}
+
+mark {
+    background-color: #d6eaf8;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.opcion-inline {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* =====================================================
+   3.6. ESTILIZADO PROFESIONAL DE TABLAS
+   ===================================================== */
+
+/* Tabla */
+
+table {
+    width: 100%;
+    border-collapse: collapse;   /* Une los bordes de las celdas en una sola línea limpia */
+    margin-top: 15px;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #ffffff;
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #dddddd;   /* Solo línea horizontal inferior */
+}
+
+/* Filas pares con fondo suave (efecto cebra) */
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* Resaltar la fila al pasar el ratón */
+
+tbody tr:hover {
+    background-color: #eef5fc;
+}
+
+
+/* =====================================================
+   3.7. DISEÑO DEL FORMULARIO DE CONTACTO
+   ===================================================== */
+
+/* Agrupaciones del formulario */
+
+fieldset {
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fafafa;
+}
+
+legend {
+    font-weight: bold;
+    color: #2c3e50;
+    padding: 0 8px;
+}
+
+/* Etiquetas y campos de texto */
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+/* Efecto al hacer clic dentro de un campo */
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    background-color: #ffffff;
+}
+
+/* Botones submit y reset */
+
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+input[type="submit"] {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+input[type="reset"] {
+    background-color: #e0e0e0;
+    color: #333333;
+}
+
+input[type="reset"]:hover {
+    background-color: #cccccc;
 }
