@@ -119,6 +119,10 @@ main img {
     margin: 10px 0;
 }
 
+section div img {
+    width: 250px;
+}
+
 main ul {
     list-style: none;
     padding-left: 10px;
