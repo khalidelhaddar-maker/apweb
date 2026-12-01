@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333333;
+}
+
+:root {
+    --color-principal: #2c3e50;
+    --color-acento: #3498db;
+    --color-fondo: #f4f6f9;
+    --color-texto: #333333;
+}
+
+/* Después, para usar un color guardado, escribe var(--nombre): */
+h1 {
+    color: var(--color-principal);
+}
+
+main {
+    max-width: 900px;      /* Ancho máximo del contenido */
+    margin: 20px auto;     /* 20px arriba/abajo y 'auto' a izquierda/derecha para centrar */
+    padding: 0 20px;       /* Espacio interior lateral para pantallas pequeñas */
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+nav {
+    background-color: #2c3e50;
+    padding: 15px;
+    display: flex;              /* Coloca los enlaces en fila horizontal */
+    justify-content: center;    /* Centra los enlaces horizontalmente */
+    gap: 15px;                  /* Espacio de separación entre cada enlace */
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;      /* Quita el subrayado azul por defecto */
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #34495e;  /* Cambia el fondo al pasar el ratón */
+}
+
+nav a.activo {
+    background-color: #3498db;  /* Color distintivo para la página actual */
+    color: #ffffff;
+}

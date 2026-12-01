@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Khalid El Haddar</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CV Khalid El Haddar</h1>
+        <p>Estudiante de SMR</p>
+        <img src="imagenes/GATO.avif" alt="Foto de perfil" class="foto-perfil">
+    </header>
+
+    <nav>
+        <a href="#" class="activo">Inicio</a>
+        <a href="aficiones.html">Aficiones</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+
+    <main>
+
+        <!-- Datos personales -->
+        <section id="datos-personales">
+            <h2>Khalid El Haddar</h2>
+
+            <p>
+                <i>Soy Khalid El Haddar</i>, estudiante de informática
+                en el IES Sierra de Guadarrama.
+                Soy una persona responsable, trabajadora y con ganas
+                de aprender cosas nuevas.
+            </p>
+
+            <p>
+                Mi <u>objetivo</u> es sacarme el título este curso e ir
+                a una empresa a hacer las prácticas para tener confianza
+                de cara al <mark>mercado laboral</mark> de este ámbito.
+            </p>
+        </section>
+
+        <!-- Formación académica -->
+        <section id="formacion-academica">
+            <h2>Formación Académica</h2>
+
+            <table>
+                <tr>
+                    <th>Año</th>
+                    <th>Formación</th>
+                    <th>Centro educativo</th>
+                </tr>
+
+                <tr>
+                    <td>2011</td>
+                    <td>Educación Secundaria Obligatoria</td>
+                    <td>IES Rosa Chacel</td>
+                </tr>
+
+                <tr>
+                    <td>2025</td>
+                    <td>Ciclo Formativo SMR</td>
+                    <td>IES Sierra de Guadarrama</td>
+                </tr>
+            </table>
+
+            <h3>Idiomas</h3>
+
+            <ul>
+                <li>Español: Nivel alto</li>
+                <li>Inglés: Nivel bajo</li>
+                <li>Árabe: Nivel alto</li>
+            </ul>
+        </section>
+
+        <!-- Habilidades y competencias -->
+        <section id="habilidades-competencias">
+            <h2>Habilidades y Competencias</h2>
+
+            <ol>
+                <li>Trabajo en equipo</li>
+                <li>Compañerismo</li>
+                <li>Resolver problemas
+                    <ul>
+                        <li>HTML</li>
+                        <li>Python</li>
+                    </ul>
+                </li>
+                <li>PowerShell</li>
+                <li>Redes informáticas</li>
+            </ol>
+        </section>
+
+        <!-- Habilidades personales -->
+        <section id="habilidades-personales">
+            <h2>Habilidades Personales</h2>
+
+            <ol>
+                <li>Empatía</li>
+                <li>Comunicación asertiva</li>
+                <li>Adaptabilidad</li>
+                <li>Creatividad</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - CV Khalid El Haddar</p>
+    </footer>
+
+</body>
+</html>
